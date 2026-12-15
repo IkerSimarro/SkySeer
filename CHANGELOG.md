@@ -3,7 +3,7 @@
 What changed, phase by phase, with the measured effect of each change. Dates are when the
 work was done. Full detail is in the commit messages.
 
-## [Unreleased]
+## [1.0.2] - 2026-12-15
 
 - The README opens with a 40-second video tour (hosted by GitHub, not committed); the
   animated satellite picture moved to "How it works".
