@@ -69,4 +69,5 @@ techniques, clean tested code.
 ## Project skills (`.claude/skills/`)
 `validate` (quality gate), `analyze-footage` (real-video investigation workflow),
 `simulate` (synthetic scenarios with known truth), `interview-prep` (explain, quiz and
-mock-interview the author), `portfolio-update` (README/CHANGELOG with measured claims).
+mock-interview the author), `portfolio-update` (README/CHANGELOG with measured claims),
+`first-light` (the station's first nights: pull results from its API, record them honestly).

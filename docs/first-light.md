@@ -91,10 +91,12 @@ footage**, checked against an independent source.
 - **Disk.** `du -sh ~/skyseer/data/live/*`: write down the gigabytes per night. Old
   clips are deleted after 30 days, or sooner if the disk runs low.
 - **Temperature** inside the box on the warmest day (the Pi slows down above ~80 °C).
-- **The Geminids**, the year's strongest meteor shower, peak on the night of
-  **13-14 December 2026**. That night the Moon is a 21% crescent that sets at about
-  21:50 Madrid time (20:50 UTC), so the rest of the night is dark. Write down the
-  meteors per hour after midnight, and how many SkySeer assigned to the Geminids.
+- **A meteor shower.** The Quadrantids peak on the night of **3-4 January 2027**, with
+  the Moon a 13% crescent, up only about 2 hours and never above 14° (Madrid; worked
+  out with SkySeer's Moon module). Write down the meteors per hour after midnight, and
+  how many SkySeer assigned to the Quadrantids.
+- **A full-Moon night.** On 22 December (the Ursids) a 98% Moon is up all night: the
+  real test of the Moon system (see "A moonlit night" below).
 
 ## What to write down
 
@@ -109,7 +111,7 @@ footage**, checked against an independent source.
 | Satellites named, first night | Events page | __ named; __ of __ checked correct (Heavens-Above) |
 | Camera clock error from satellites | satellite event pages | __ s |
 | Meteors | Night report | __ meteors, __ assigned to showers |
-| Geminids peak night | Night report, 13-14 Dec | __ meteors/h, __% assigned to Geminids |
+| Quadrantids peak night | Night report, 3-4 Jan 2027 | __ meteors/h, __% assigned to Quadrantids |
 | Reviewed events | review buttons | __ reviewed, __ false alarms |
 | Power-cut test | Sessions page | cut off at __, restarted: yes / no |
 | Disk per night | `du -sh` | __ GB |
